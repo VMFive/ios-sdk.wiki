@@ -64,20 +64,24 @@ For Title Label, `nativeTitleTextLabel` will fill `UILabel` with text that SDK r
 
 <details>
 <summary>Objective-C</summary>
+
 ```objc
 - (UILabel *)nativeTitleTextLabel {
     return self.titleLabel;
 }
 ```
+
 </details>
 
 <details>
 <summary>Swift</summary>
+
 ```swift
 func nativeTitleTextLabel() -> UILabel {
     return self.titleLabel
 }
 ```
+
 </details>
 
 # CTA Button
@@ -89,20 +93,24 @@ We will use a `UILabel` to get text from server
 
 <details>
 <summary>Objective-C</summary>
+
 ```objc
 - (UILabel *)nativeCallToActionTextLabel {
     return self.ctaLabel;
 }
 ```
+
 </details>
 
 <details>
 <summary>Swift</summary>
+
 ```swift
 func nativeCallToActionTextLabel() -> UILabel {
     return self.ctaLabel
 }
 ```
+
 </details>
 
 ## Change the text of Button by KVO
@@ -110,6 +118,7 @@ When the value of text is changed in`UILabel`, we notify the button to change it
 
 <details>
 <summary>Objective-C</summary>
+
 ```objc
 #pragma mark - KVO
 
@@ -134,10 +143,12 @@ When the value of text is changed in`UILabel`, we notify the button to change it
     [self removeObserver:self forKeyPath:@"ctaLabel.text"];
 }
 ```
+
 </details>
 
 <details>
 <summary>Swift</summary>
+
 ```swift
 // MARK: KVO
 extension SampleView1 {
@@ -166,6 +177,7 @@ class SampleView1: UIView {
     
 }
 ```
+
 </details>
 
 # Pass nib to SDK and assign Clickables 
@@ -173,6 +185,7 @@ Finally, we have to assign the nib file to SDK and the clickables.
 
 <details>
 <summary>Objective-C</summary>
+
 ```objc
 + (UINib *)nibForAd {
     return [UINib nibWithNibName:@"SampleView1" bundle:nil];
@@ -182,10 +195,12 @@ Finally, we have to assign the nib file to SDK and the clickables.
     return @[ self.ctaButton ];
 }
 ```
+
 </details>
 
 <details>
 <summary>Swift</summary>
+
 ```swift
 static func nibForAd() -> UINib {
      return UINib.init(nibName: "SampleView1", bundle: nil)
@@ -195,6 +210,7 @@ func clickableViews() -> [AnyObject] {
     return [ self.ctaButton ]
 }
 ```
+
 </details>
 
 Now we have finished the customization, you can check :[Objective-C](https://github.com/VMFive/ios-sdk-demo/tree/master/ios-sdk-demo/Views/SampleView1) / [Swift](https://github.com/VMFive/ios-sdk-demo-swift/tree/master/ios-sdk-demo-swift/Views/SampleView1) 
