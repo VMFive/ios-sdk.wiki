@@ -1,8 +1,8 @@
-## Global Version Wiki
+## Global
 
 ***
 
-## 中文維基
+## 中文
 - [概論](https://github.com/VMFive/ios-sdk/wiki/%E6%A6%82%E8%AB%96)
     - [安裝方式](https://github.com/VMFive/ios-sdk/wiki/%E5%AE%89%E8%A3%9D%E6%96%B9%E6%B3%95)
 - 原生廣告
