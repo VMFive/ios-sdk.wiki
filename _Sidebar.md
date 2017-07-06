@@ -8,3 +8,4 @@
 - 原生廣告
     - [設計原生廣告 Layout](https://github.com/VMFive/ios-sdk/wiki/%E8%A8%AD%E8%A8%88%E5%8E%9F%E7%94%9F%E5%BB%A3%E5%91%8A-Layout)
     - [載入並展示原生廣告](https://github.com/VMFive/ios-sdk/wiki/%E8%BC%89%E5%85%A5%E4%B8%A6%E5%B1%95%E7%A4%BA%E5%8E%9F%E7%94%9F%E5%BB%A3%E5%91%8A)
+    - [在 TableView 中置入原生廣告](https://github.com/VMFive/ios-sdk/wiki/%E5%9C%A8-TableView-%E4%B8%AD%E7%BD%AE%E5%85%A5%E5%8E%9F%E7%94%9F%E5%BB%A3%E5%91%8A)
