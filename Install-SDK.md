@@ -1,5 +1,5 @@
 ## CocoaPods
-1. In `Podfile` , add `pod 'VMFiveAdNetwork', '~> 3.1.4'`
+1. In `Podfile` , add `pod 'VMFiveAdNetwork', '~> 3.1.9'`
 2. Use `pod install` to install SDK.
 
 ## Manually Install SDK
